@@ -3,21 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <meta name="description" content="Portfolio of Syed Taha Haider Zaidi" />
+    <title>Syed Taha Portfolio</title>
   </head>
   <body>
     <header>
-      <h1>logo</h1>
+      <h1>STZ Portfolio</h1>
     </header>
     <nav>
-      <a href="#Home">Home</a>
+      <a href="#hero-Section">Home</a>
       <a href="#Education">Education</a>
       <a href="#Skills">Skills</a>
       <a href="#Project">Project</a>
       <a href="#Contact">Contact</a>
     </nav>
     <main>
-      <section>
+      <section id="hero-Section">
         <span>Profile Section</span>
         <h1>Syed Taha Haider Zaidi</h1>
         <p>
@@ -29,58 +30,76 @@
           problem-solving skills, and take on challenging projects that help me
           grow as a full-stack developer.
         </p>
-        <img src="profile-pic.png" alt="profile-pic" />
+        <img src="profile-pic.png" alt="Profile picture of Syed Taha Haider Zaidi" />
       </section>
-      <section>
+      <section id="Education">
         <h2>Education</h2>
         <ul>
-          <li>
-            BS - Computer Science wih ziauddin university
-          </li>
-          <li>
-            Intermidiate education with sindh board
-          </li>
+          <li>BS - Computer Science with ziauddin university</li>
+          <li>Intermediate education with sindh board</li>
         </ul>
       </section>
-      <section>
+      <section id="Skills">
         <h2>Skills</h2>
         <ol>
-            <li>Nodejs</li>
-            <li>React</li>
-            <li>MongoDB</li>
-            <li>Express</li>
+          <li>Nodejs</li>
+          <li>React</li>
+          <li>MongoDB</li>
+          <li>Express</li>
         </ol>
       </section>
-      <section>
+      <section id="projects">
         <h2>Projects</h2>
         <table>
+          <thead>
             <tr>
-                <th>Name</th>
-                <th>technologies</th>
-                <th>status</th>
+              <th>Name</th>
+              <th>Technologies</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Erp product</td>
+              <td>mern Stack</td>
+              <td>pending</td>
             </tr>
             <tr>
-                <td>
-                    Erp product
-                </td>
-                <td>
-                    mern Stack
-                </td>
-                <td>
-                    pending
-                </td>
+              <td>Portfolio</td>
+              <td>react</td>
+              <td>Done</td>
             </tr>
+            <tr>
+              <td>E-commerce</td>
+              <td>mern Stack</td>
+              <td>pending</td>
+            </tr>
+          </tbody>
         </table>
-    </section>
+      </section>
+      <aside>
+        <h3>quick link</h3>
+        <ul>
+          <li>github</li>
+          <li>LinkedIn</li>
+        </ul>
+      </aside>
+
+      <form action="">
+        <fieldset>
+          <legend>Contact me</legend>
+          <label for="name">Full Name</label>
+          <input id="name" type="text" name="name" />
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required />
+          <label for="msg">Message</label>
+          <textarea name="msd" id="msg"></textarea>
+          <input type="submit" id="submit" name="submit" />
+        </fieldset>
+      </form>
     </main>
-    <form action="">
-        <label for="name">Full Name</label>
-        <input type="text" name="name">
-        <label for="email">Email</label>
-        <input type="email" name="email">
-        <label for="msg">Message</label>
-        <input type="text" name="msg">
-        <input type="submit" name="submit">
-    </form>
+    <footer id="footer">
+         <p>© 2026 Syed Taha Haider Zaidi</p>
+    </footer>
   </body>
 </html>
